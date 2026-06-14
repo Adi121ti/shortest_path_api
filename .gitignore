@@ -1,0 +1,16 @@
+/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.DS_Store
+*.egg-info/
+env/
+.env
+*.pyc
+coverage/
+.pytest_cache/
+docs/_build/
+.venv_real/
+data/geocode_cache.json
